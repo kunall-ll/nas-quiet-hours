@@ -1,0 +1,9 @@
+{
+  "timezone": "UTC",
+  "quiet_start": "22:00",
+  "quiet_end": "06:00",
+  "check_seconds": 30,
+  "process_rules": [],
+  "pause_containers": [],
+  "protected_containers": []
+}

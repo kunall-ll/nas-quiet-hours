@@ -1,0 +1,2 @@
+# Only needed when managing Docker containers.
+docker>=7,<8
